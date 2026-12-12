@@ -2,7 +2,6 @@
 
 [![Versión](https://img.shields.io/badge/Versi%C3%B3n-0.0.1-8b5cf6?style=for-the-badge&logoColor=white&labelColor=4c1d95)](https://github.com/barriagada666-collab) [![Node](https://img.shields.io/badge/Node-339933?style=for-the-badge&labelColor=14532d&logo=node.js&logoColor=white)](https://github.com/barriagada666-collab) [![Vite](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&labelColor=1e1b4b&logo=vite&logoColor=white)](https://github.com/barriagada666-collab) [![Astro](https://img.shields.io/badge/Astro-ec4899?style=for-the-badge&labelColor=831843&logo=astro&logoColor=white)](https://github.com/barriagada666-collab) [![Licencia](https://img.shields.io/badge/Licencia-MIT-ca8a04?style=for-the-badge&logoColor=white&logo=gnu&labelColor=713f12)](https://github.com/barriagada666-collab)
 
-
 ![Astro Supabase Starter Preview](astro-supabase-starter-preview.png)
 
 **View demo:** [https://astro-supabase-starter.netlify.app/](https://astro-supabase-starter.netlify.app/)
@@ -12,7 +11,6 @@ The Astro Supabase starter demonstrates how to integrate **Supabase** into an As
 ## Deploying to Netlify
 
 If you click "Deploy to Netlify" button, it will create a new repo for you that looks exactly like this one, and sets that repo up immediately for deployment on Netlify.
-
 
 ## Astro Commands
 
